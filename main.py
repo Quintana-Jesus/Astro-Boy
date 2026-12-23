@@ -32,7 +32,7 @@ while jugando:
         frecuencia_actual = 15
         
     contador_frames += 1
-    if contador_frames >= config.FRECUENCIA_APARICION:
+    if contador_frames >= frecuencia_actual:
         enemigos.append(Enemigo())
         contador_frames = 0
     for enemigo in enemigos[:]:
