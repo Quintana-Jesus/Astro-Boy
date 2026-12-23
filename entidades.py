@@ -5,8 +5,8 @@ class Jugador:
         x = config.ANCHO // 2 - config.JUGADOR_TAMANO // 2
         y = config.ALTO // 2 - config.JUGADOR_TAMANO // 2
 
-        self.rect = pygame.Rect(x, y, config.ENEMIGO_TAMANO, config.ENEMIGO_TAMANO)
-        self.velocidad = config.ENEMIGO_VELOCIDAD
+        self.rect = pygame.Rect(x, y, config.JUGADOR_TAMANO, config.JUGADOR_TAMANO)
+        self.velocidad = config.JUGADOR_VELOCIDAD
 
     def mover(self):
         teclas = pygame.key.get_pressed()
