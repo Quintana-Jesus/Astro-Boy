@@ -13,6 +13,7 @@ enemigos = []
 puntuacion = 0 
 contador_frames = 0
 jugando = True
+perdio = False
 
 
 while jugando:
@@ -38,9 +39,9 @@ while jugando:
     for enemigo in enemigos[:]:
         enemigo.mover()
         if jugador.rect.colliderect(enemigo.rect):
-            print(f"\t GAME OVER! \t\n",
-                f"Puntuacion: {puntuacion}\t")
             jugando = False
+            perdio = True
+            break
         if enemigo.fuera_de_pantalla():
             enemigos.remove(enemigo)
             puntuacion += 1
@@ -53,6 +54,14 @@ while jugando:
     display.blit(texto_puntos, (10, 10))
     pygame.display.flip()
     reloj.tick(config.FPS)
+
+if perdio:
+    mensaje = f"GAME OVER - Puntos: {puntuacion}"
+    texto_fin = fuente.render(mensaje, True, config.COLOR_TEXTO)
+    posicion = texto_fin.get_rect(center=(config.ANCHO // 2, config.ALTO // 2))
+    display.blit(texto_fin, posicion)
+    pygame.display.flip()
+    pygame.time.wait(2000)
 
 pygame.quit()
 sys.exit()
