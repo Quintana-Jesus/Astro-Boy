@@ -29,7 +29,7 @@ main.py        bucle principal del juego
 
 ## De dónde salió la idea
 
-> ESCRIBE AQUÍ, con tus palabras, de dónde salió la idea del juego y qué querías lograr. Borra esta línea cuando termines.
+Este juego lo creé yo a los 16 años y fue mi primer contacto con crear software. Lo hice con el fin de aprender y de juntar las dos cosas que más me gustan: los videojuegos y crear cosas. Hace poco lo retomé para corregir errores y agregar la pantalla de GAME OVER; el resto del juego sigue siendo el original.
 
 ## Qué haría distinto hoy
 
